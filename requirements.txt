@@ -3,3 +3,4 @@
 # purpose: Install required dependencies for the edge-tts library
 
 edge-tts
+moviepy

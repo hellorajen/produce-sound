@@ -1,0 +1,5 @@
+# filename: requirements.txt
+# filename: requirements.txt
+# purpose: Install required dependencies for the edge-tts library
+
+edge-tts

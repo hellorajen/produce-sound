@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "archetype": "ramu",
+    "character_name": "Ramu (Customer)",
+    "feeling": "innocent_earnest",
+    "text": "Excuse me, sir... I filed a complaint about my frozen account last month. You told me it would be unfrozen in three days, but it is still locked..."
+  },
+  {
+    "id": 2,
+    "archetype": "sanju",
+    "character_name": "Sanju (Bank Rep)",
+    "feeling": "slick_dodging",
+    "text": "Oh, don't worry at all! Our central backend system is undergoing routine sync. It's standard procedure—it takes 30 working days, but I have personally raised a P1 priority ticket for you!"
+  },
+  {
+    "id": 3,
+    "archetype": "ramu",
+    "character_name": "Ramu (Customer)",
+    "feeling": "innocent_confused",
+    "text": "30 working days?! But every single week you give me a new ticket number and reset the resolution clock..."
+  },
+  {
+    "id": 4,
+    "archetype": "madhu",
+    "character_name": "Madhu (Manager)",
+    "feeling": "commanding_leader",
+    "text": "Sanju, stop the smart talking right now! He already has a Supervisory Reference Token! Our regulatory deadline is the end of this month—we only have five days left!"
+  },
+  {
+    "id": 5,
+    "archetype": "madhu",
+    "character_name": "Madhu (Manager)",
+    "feeling": "commanding_leader",
+    "text": "If this isn't resolved, I will have to answer directly to the central regulators! Do whatever it takes, solve this to customer satisfaction, and get his consent upon resolution... right now!"
+  }
+]

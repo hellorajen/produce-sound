@@ -1,0 +1,29 @@
+[
+  {
+    "scene_number": 1,
+    "character": "Customer",
+    "dialogue_text": "Where is my money? It's been 5 days and my account is locked!",
+    "emotion": "Stressed & Angry",
+    "image_file": "panel_1_01.png",
+    "audio_file": "panel_1_01_voice.mp3",
+    "google_flow_prompt": "Cinematic 9:16 video clip. Character: Customer. Emotion: Stressed & Angry. Camera: Slow zoom in on face. Natural facial movement, eye blinking, lip-sync to audio dialogue."
+  },
+  {
+    "scene_number": 2,
+    "character": "Bank Rep",
+    "dialogue_text": "Standard protocol sir, 30 working days SLA. Please be patient.",
+    "emotion": "Slick & Overconfident",
+    "image_file": "panel_1_02.png",
+    "audio_file": "panel_1_02_voice.mp3",
+    "google_flow_prompt": "Cinematic 9:16 video clip. Character: Bank Rep. Emotion: Slick & Overconfident. Camera: Static medium shot with slight head tilt. Natural facial movement, eye blinking, lip-sync to audio dialogue."
+  },
+  {
+    "scene_number": 3,
+    "character": "Regulator / Manager",
+    "dialogue_text": "Stop right there! Supervisory Reference Token active. The clock is ticking!",
+    "emotion": "Commanding & Stern",
+    "image_file": "panel_1_03.png",
+    "audio_file": "panel_1_03_voice.mp3",
+    "google_flow_prompt": "Cinematic 9:16 video clip. Character: Regulator / Manager. Emotion: Commanding & Stern. Camera: Dynamic push-in with camera shake. Natural facial movement, eye blinking, lip-sync to audio dialogue."
+  }
+]
